@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+.v13/
+.ipynb_checkpoints/
+
+# Environment and secrets
+.env
+.env.*
+*.env
+!.env.example
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Frontend
+node_modules/
+dist/
+build/
+.next/
+
+# Model training checkpoints
+checkpoint-*/
+
+# Temporary files
+*.tmp
+*.cache
+
+
+venv313/
