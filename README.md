@@ -1,5 +1,5 @@
 # HDFC Banking AI Assistant
-
+Video Explanation: https://drive.google.com/drive/folders/1wbdjnyX-oTnkGk8hO3rAxt2-Xc0BkQYa?usp=sharing
 Team prototype with FastAPI, PostgreSQL, a RAG knowledge module, and a fine-tuned
 Qwen-based response module.
 
